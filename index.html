@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+
+<body>
+  <div class="container">
+    <h2>Currency Converter</h2>
+
+    <!-- Subtitle -->
+    <p class="subtitle">
+      Real-time currency converter built using JavaScript and public APIs.
+    </p>
+
+    <form>
+      <!-- Amount -->
+      <div class="amount">
+        <p>Enter Amount</p>
+        <input type="number" min="1" value="1" />
+      </div>
+
+      <!-- Dropdowns -->
+      <div class="dropdown">
+        <div class="from">
+          <p>From</p>
+          <div class="select-container">
+            <img src="https://flagsapi.com/US/flat/64.png" alt="From Flag" />
+            <select name="from"></select>
+          </div>
+        </div>
+
+        <!-- Swap Icon -->
+        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+        <div class="to">
+          <p>To</p>
+          <div class="select-container">
+            <img src="https://flagsapi.com/IN/flat/64.png" alt="To Flag" />
+            <select name="to"></select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div class="msg"></div>
+
+      <!-- Status -->
+      <p class="status">Live exchange rates</p>
+
+      <!-- Button -->
+      <button>Get Exchange Rate</button>
+    </form>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Built by Prateeksha Shukla using JavaScript 💻</p>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script src="codes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
